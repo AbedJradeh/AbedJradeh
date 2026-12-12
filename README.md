@@ -1,6 +1,6 @@
 # Abed Jradeh
 
-Network and full-stack engineer. I run ISP network operations on MikroTik RouterOS at Energy Bridge (Lebanon), lead a small operations team, and build the software I want around the network: monitoring, IP management and infrastructure as code. My goal for every system is that I can deploy, monitor, roll back and restore it without a human babysitting it.
+Network and full-stack engineer. I run ISP network operations on MikroTik RouterOS at Energy Bridge (Lebanon), lead the network operations desk at Pro Vision, and build the software I want around the network: monitoring, IP management and infrastructure as code. My goal for every system is that I can deploy, monitor, roll back and restore it without a human babysitting it.
 
 ## Featured work
 
