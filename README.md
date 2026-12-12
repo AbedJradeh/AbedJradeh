@@ -14,6 +14,8 @@ Each badge below is the live CI status of that repo. Where a badge is not green,
 
 Some of my products are commercial and closed-source (Rust/Tauri desktop and Android apps, network diagnostics). Demos are available on request.
 
+Live: [NetTruth](https://nettruth.nettruth.workers.dev/), a browser-based internet speed test that separates the home network, the provider line, the link abroad and access to services.
+
 ## Day job: ISP network operations
 
 - Daily MikroTik RouterOS work: PPPoE, VLANs, firewall filter/NAT/mangle rules, WireGuard, SNMP, RADIUS, client router provisioning for DSL and fiber customers.
