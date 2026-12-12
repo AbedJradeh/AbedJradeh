@@ -20,7 +20,7 @@ Some of my products are commercial and closed-source (Rust/Tauri desktop and And
 - Tower sectors and wireless links (RB912-series boards, SXT): channel and frequency planning, link alignment, signal and interference diagnostics, on-site fault repair.
 - Fiber and core equipment: OLT, ONU and PON gear, fiber splicing, Cisco switch configuration backups, Fortinet firewall configuration and backup.
 - Monitoring: The Dude and Telegram alert bots on the live network; an in-house Grafana, Telegraf and VictoriaMetrics platform for client latency.
-- Team lead of a team of 5 on an evening network operations desk; I also guide junior frontend and backend developers.
+- Support 1,000+ active ISP subscribers across Energy Bridge and Pro Vision. Team lead of a team of 5 on the Pro Vision evening network operations desk; I also guide junior frontend and backend developers.
 
 Customer and network details from my employers are never published in these repositories. The public projects use synthetic data only.
 
